@@ -20,7 +20,9 @@ jobs:
 
       - name: Echo Go version
         run:  go version
+        
       - name: Run Tests
         run: go test ./...
-      - name: Force Success	
-      	run: (exit 0)
+        
+      - name: Force Success
+        run: (exit 0)
